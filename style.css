@@ -1,0 +1,547 @@
+ * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Montserrat', sans-serif;
+      background: #fefcf8;
+      color: #2c2418;
+      scroll-behavior: smooth;
+    }
+
+    /* Container */
+    .container {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* HEADER */
+    header {
+      background: linear-gradient(135deg, #1a4d2e 0%, #0e3a22 100%);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+    }
+
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 16px 0;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .logo i {
+      font-size: 2.2rem;
+      color: #f5c542;
+    }
+
+    .logo h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.5rem;
+      font-weight: 700;
+      color: #f9e7b3;
+      letter-spacing: -0.3px;
+    }
+
+    .logo span {
+      font-size: 0.8rem;
+      display: block;
+      color: #d4c17c;
+      font-weight: 400;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 28px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      font-weight: 600;
+      color: #fef2da;
+      transition: 0.3s;
+      font-size: 0.95rem;
+    }
+
+    .nav-links a:hover, .nav-links a.active {
+      color: #f5c542;
+    }
+
+    .btn-contact {
+      background: #f5c542;
+      color: #1a4d2e !important;
+      padding: 8px 20px;
+      border-radius: 40px;
+      font-weight: 700;
+    }
+
+    .btn-contact:hover {
+      background: #ffd966;
+      transform: scale(1.02);
+    }
+
+    /* HERO SECTION AVEC IMAGE DE FOND (couleurs Bénin) */
+    .hero {
+      background: linear-gradient(rgba(26, 77, 46, 0.85), rgba(14, 58, 34, 0.9)), url('https://placehold.co/1600x800/2a6b44/f5e6c8?text=BENIN+Academy') center/cover;
+      padding: 100px 0;
+      text-align: center;
+      color: white;
+    }
+
+    .hero h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: 3rem;
+      font-weight: 700;
+      margin-bottom: 20px;
+      text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+    }
+
+    .hero p {
+      font-size: 1.2rem;
+      max-width: 700px;
+      margin: 0 auto 30px;
+      opacity: 0.95;
+    }
+
+    .hero-buttons {
+      display: flex;
+      gap: 20px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    .btn-primary {
+      background: #f5c542;
+      color: #1a4d2e;
+      padding: 14px 36px;
+      border-radius: 50px;
+      font-weight: 700;
+      text-decoration: none;
+      transition: 0.3s;
+      display: inline-block;
+      border: none;
+      cursor: pointer;
+    }
+
+    .btn-secondary {
+      background: transparent;
+      color: #f5c542;
+      padding: 14px 36px;
+      border-radius: 50px;
+      font-weight: 700;
+      text-decoration: none;
+      border: 2px solid #f5c542;
+      transition: 0.3s;
+    }
+
+    .btn-primary:hover {
+      background: #ffda77;
+      transform: translateY(-3px);
+    }
+
+    .btn-secondary:hover {
+      background: rgba(245,197,66,0.15);
+      transform: translateY(-3px);
+    }
+
+    /* Features / valeurs */
+    .features {
+      padding: 70px 0 40px;
+      background: #fffcf5;
+    }
+
+    .section-title {
+      text-align: center;
+      font-family: 'Playfair Display', serif;
+      font-size: 2.2rem;
+      color: #1a4d2e;
+      margin-bottom: 48px;
+      position: relative;
+    }
+    .section-title:after {
+      content: '';
+      display: block;
+      width: 80px;
+      height: 3px;
+      background: #f5c542;
+      margin: 12px auto 0;
+      border-radius: 4px;
+    }
+
+    .features-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 35px;
+    }
+
+    .feature-card {
+      text-align: center;
+      padding: 30px 20px;
+      background: white;
+      border-radius: 24px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+      transition: 0.3s;
+    }
+
+    .feature-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 20px 35px rgba(0,0,0,0.1);
+    }
+
+    .feature-card i {
+      font-size: 2.8rem;
+      color: #f5c542;
+      margin-bottom: 20px;
+    }
+
+    .feature-card h3 {
+      font-size: 1.4rem;
+      margin-bottom: 12px;
+      color: #1a4d2e;
+    }
+
+    /* INFOS PRATIQUES - blocs */
+    .info-highlight {
+      background: #eef4e9;
+      padding: 50px 0;
+    }
+
+    .info-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 30px;
+      justify-content: center;
+    }
+
+    .info-card {
+      background: white;
+      border-radius: 28px;
+      padding: 30px;
+      flex: 1;
+      min-width: 250px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.05);
+      border-left: 6px solid #f5c542;
+    }
+
+    .info-card h3 {
+      font-size: 1.5rem;
+      color: #1a4d2e;
+      margin-bottom: 16px;
+    }
+
+    .info-card p, .info-card li {
+      color: #4a3f32;
+      line-height: 1.6;
+    }
+
+    .info-card ul {
+      list-style: none;
+      padding-left: 0;
+    }
+    .info-card li {
+      margin: 12px 0;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .info-card li i {
+      color: #f5c542;
+      width: 24px;
+    }
+
+    /* Galerie d'images */
+    .gallery {
+      padding: 60px 0;
+      background: #fffcf5;
+    }
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 25px;
+    }
+    .gallery-item {
+      border-radius: 20px;
+      overflow: hidden;
+      height: 220px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+      transition: 0.3s;
+    }
+    .gallery-item img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: 0.4s;
+    }
+    .gallery-item:hover img {
+      transform: scale(1.05);
+    }
+ /* Événements / actualités */
+    .events {
+      background: #fdf8ef;
+      padding: 60px 0;
+    }
+    .event-card {
+      background: white;
+      border-radius: 24px;
+      padding: 24px;
+      margin-bottom: 20px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      align-items: center;
+      box-shadow: 0 5px 12px rgba(0,0,0,0.05);
+    }
+    .event-date {
+      background: #1a4d2e;
+      color: #f5c542;
+      border-radius: 20px;
+      padding: 12px 22px;
+      text-align: center;
+      font-weight: 700;
+      min-width: 100px;
+    }
+    .event-date span {
+      font-size: 1.8rem;
+      font-weight: 800;
+      display: block;
+    }
+    .event-content {
+      flex: 1;
+    }
+    .event-content h4 {
+      font-size: 1.3rem;
+      color: #1a4d2e;
+    }
+
+    /* Formulaire de contact */
+    .contact-section {
+      padding: 70px 0;
+      background: linear-gradient(145deg, #ffffff 0%, #f6f2ea 100%);
+    }
+    .contact-wrapper {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 40px;
+      background: white;
+      border-radius: 40px;
+      overflow: hidden;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.08);
+    }
+    .contact-info {
+      background: #1a4d2e;
+      padding: 45px 35px;
+      flex: 1;
+      color: white;
+    }
+    .contact-info h3 {
+      font-size: 1.8rem;
+      font-family: 'Playfair Display', serif;
+      margin-bottom: 20px;
+    }
+    .contact-info p {
+      margin: 20px 0;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .contact-form {
+      flex: 1;
+      padding: 45px 35px;
+    }
+    .form-group {
+      margin-bottom: 20px;
+    }
+    input, textarea {
+      width: 100%;
+      padding: 14px 18px;
+      border: 1px solid #e0d6ca;
+      border-radius: 30px;
+      font-family: inherit;
+      outline: none;
+      transition: 0.2s;
+    }
+    input:focus, textarea:focus {
+      border-color: #f5c542;
+    }
+    .submit-btn {
+      background: #1a4d2e;
+      color: white;
+      border: none;
+      padding: 14px 32px;
+      border-radius: 40px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: 0.2s;
+    }
+    .submit-btn:hover {
+      background: #f5c542;
+      color: #1a4d2e;
+    }
+
+    footer {
+      background: #0e2a1c;
+      color: #e9e0cf;
+      padding: 40px 0 25px;
+      text-align: center;
+    }
+    .footer-social i {
+      font-size: 1.5rem;
+      margin: 0 12px;
+      color: #f5c542;
+      transition: 0.2s;
+    }
+
+    @media (max-width: 768px) {
+      .navbar { flex-direction: column; }
+      .hero h2 { font-size: 2rem; }
+      .section-title { font-size: 1.8rem; }
+    }
+
+    /* Ajoutez ces styles à la fin de votre fichier style.css */
+
+/* ============================================
+   MENU HAMBURGER - STYLES RESPONSIVE
+   ============================================ */
+
+/* Masquer le bouton hamburger sur desktop */
+.hamburger {
+  display: none;
+  cursor: pointer;
+  flex-direction: column;
+  gap: 5px;
+  z-index: 200;
+}
+
+.hamburger span {
+  display: block;
+  width: 28px;
+  height: 3px;
+  background-color: #fef2da;
+  border-radius: 4px;
+  transition: all 0.3s ease-in-out;
+}
+
+/* Animation du hamburger en "X" quand actif */
+.hamburger.active span:nth-child(1) {
+  transform: translateY(8px) rotate(45deg);
+}
+
+.hamburger.active span:nth-child(2) {
+  opacity: 0;
+  transform: translateX(-10px);
+}
+
+.hamburger.active span:nth-child(3) {
+  transform: translateY(-8px) rotate(-45deg);
+}
+
+/* Styles pour mobile */
+@media (max-width: 768px) {
+  .navbar {
+    position: relative;
+  }
+  
+  .hamburger {
+    display: flex;
+  }
+  
+  .nav-links {
+    position: fixed;
+    top: 0;
+    right: -100%;
+    width: 75%;
+    max-width: 320px;
+    height: 100vh;
+    background: linear-gradient(135deg, #1a4d2e 0%, #0e3a22 100%);
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 35px;
+    transition: right 0.3s ease-in-out;
+    z-index: 150;
+    box-shadow: -5px 0 30px rgba(0,0,0,0.2);
+    padding: 80px 20px 40px;
+  }
+  
+  .nav-links.active {
+    right: 0;
+  }
+  
+  .nav-links li {
+    width: 100%;
+    text-align: center;
+  }
+  
+  .nav-links a {
+    display: block;
+    font-size: 1.2rem;
+    padding: 12px 0;
+  }
+  
+  .nav-links .btn-contact {
+    background: #f5c542;
+    color: #1a4d2e !important;
+    padding: 12px 30px;
+    display: inline-block;
+    width: auto;
+    margin-top: 10px;
+  }
+  
+  /* Overlay sombre quand menu ouvert */
+  body.menu-open::before {
+    content: '';
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.5);
+    z-index: 140;
+  }
+  
+  /* Ajustement du header sur mobile */
+  header {
+    position: sticky;
+    top: 0;
+  }
+  
+  .navbar {
+    padding: 12px 0;
+  }
+  
+  .logo h1 {
+    font-size: 1.2rem;
+  }
+  
+  .logo i {
+    font-size: 1.8rem;
+  }
+  
+  .logo span {
+    font-size: 0.7rem;
+  }
+}
+
+/* Très petits écrans (moins de 480px) */
+@media (max-width: 480px) {
+  .nav-links {
+    width: 85%;
+  }
+  
+  .nav-links a {
+    font-size: 1rem;
+  }
+}
